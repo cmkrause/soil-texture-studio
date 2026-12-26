@@ -1,0 +1,4 @@
+sample_id,sand,silt,clay,color,calculated
+A,40,40,20,#e41a1c,clay
+B,65,25,10,#377eb8,silt
+C,10,45,45,#4daf4a,sand
